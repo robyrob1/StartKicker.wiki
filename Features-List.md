@@ -28,8 +28,11 @@ This Kickstarter clone project has these features:
 **CRUD Implementation for Projects feature:**
 
 Create - Create new projects with title, description, funding goal, timeline, etc
+
 Read - Browse all projects and view detailed project pages
+
 Update - The project creators can edit their project information
+
 Delete - The project creators can delete their projects
 
 **Additional Features:**
@@ -46,8 +49,11 @@ Overview: Project creators can offer incentive tiers to encourage backing at dif
 **CRUD:**
 
 Create - Add new reward tiers to projects
+
 Read - Display all available rewards on project pages
+
 Update - Edit reward details and descriptions
+
 Delete - Delete the reward tiers (only if no one has backed them yet)
 
 **Additional Features:**
@@ -79,7 +85,9 @@ Overview: Organize and filter projects by type to improve discoverability.
 
 **CRUD:**
 Create/Update - Assign categories when creating or editing projects
+
 Read - Browse projects by category and use category filters
+
 Delete - Remove categories from projects, kind of goes along with the Update feature
 
 
