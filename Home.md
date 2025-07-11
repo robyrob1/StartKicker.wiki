@@ -8,12 +8,13 @@ Group Members: Armond, Rabin, Dedrick, Brian
 Git repo: https://github.com/robyrob1/Kick-Starter-Clone
 
 ## App checklist
-- Features list (working on it...)
-- DB Schema (working on it...)
+- Features list (DONE)
+- DB Schema (DONE)
 - Backend/Frontend api routes(working on it...)
-- User Stories (not started)
+- User Stories (DONE)
 - Wireframes (working on it...)
 - Scrum board(not started)
+- Redux State Shape
 
 
 ## Tech used
