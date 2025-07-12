@@ -73,7 +73,3 @@ ui: {
 }
 ```
 
-## Notes
-- Keep it simple for now
-- Add more stuff as we need it
-- Store things by ID
