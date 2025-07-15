@@ -12,7 +12,7 @@ Git repo: https://github.com/robyrob1/Kick-Starter-Clone
 - DB Schema (DONE)
 - Backend/Frontend api routes(working on it...)
 - User Stories (DONE)
-- Wireframes (working on it...)
+- Wireframes (DONE)
 - Scrum board(not started)
 - Redux State Shape
 
