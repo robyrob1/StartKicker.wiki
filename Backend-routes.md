@@ -21,7 +21,6 @@ POST   /api/projects/:projectId/categories      # Add category to a project
 DELETE /api/projects/:projectId/categories/:categoryId  # Remove category from a project
 
 # Reward Routes
-GET    /api/projects/:projectId/rewards         # (repeat) Get rewards for a project
 
 POST   /api/rewards                             # Create a new reward
 
